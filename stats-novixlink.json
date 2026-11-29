@@ -1,1 +1,1 @@
-{"machine": "novixlink", "month": "2026-11", "monthRxBytes": 24412421360, "monthTxBytes": 24879914357, "pingMs": 161, "memPct": 31.1, "diskPct": 26.9, "cpuPct": 0.0, "load": [0.0, 0.0, 0.0], "uptimeS": 497411, "deviceTs": 1795909804, "ts": "2026-11-29T07:50:01.898042+08:00"}
+{"machine": "novixlink", "month": "2026-11", "monthRxBytes": 24412506464, "monthTxBytes": 24879965425, "pingMs": 161, "memPct": 32.0, "diskPct": 26.9, "cpuPct": 0.0, "load": [0.08, 0.02, 0.01], "uptimeS": 498011, "deviceTs": 1795910404, "ts": "2026-11-29T08:00:01.957170+08:00"}
