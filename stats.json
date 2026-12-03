@@ -1,1 +1,1 @@
-{"machine": "raksmart-annual", "month": "2026-12", "monthRxBytes": 19288034176, "monthTxBytes": 18980287546, "pingMs": 164, "memPct": 12.2, "diskPct": 9.3, "cpuPct": 0.0, "load": [0.0, 0.0, 0.0], "uptimeS": 1950838, "deviceTs": 1796319315, "ts": "2026-12-04T01:35:12.982803+08:00"}
+{"machine": "raksmart-annual", "month": "2026-12", "monthRxBytes": 19288198912, "monthTxBytes": 18980343041, "pingMs": 159, "memPct": 12.3, "diskPct": 9.3, "cpuPct": 0.0, "load": [0.0, 0.0, 0.0], "uptimeS": 1951161, "deviceTs": 1796319638, "ts": "2026-12-04T01:40:36.199627+08:00"}
